@@ -41,3 +41,16 @@ Run the program:
 python decision_tree.py
 
 Breast Cancer Wisconsin Dataset from Scikit-learn.
+
+## Model Evaluation
+
+The model is evaluated using:
+
+1. Accuracy Score
+2. Confusion Matrix
+3. Precision
+4. Recall
+5. F1-Score
+
+These metrics help evaluate the classification
+performance of the Decision Tree model.
